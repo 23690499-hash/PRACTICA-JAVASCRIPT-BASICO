@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        function miFunction() {
+            document.getElementById("demo3").innerHTML = "Párvaro CAMBIÓ con función";
+        }
+        
+        function aumentar() {
+            document.getElementById('demo2').style.fontSize = '35px';
+            document.getElementById('demo2').style.color = 'red';
+        }
+    </script>
+</head>
+<body>
+    <h2>Que puede hacer JavaScript</h2>
+    <p id="demo">JavaScript puede cambiar contenido HTML.</p>
+    <button type="button" onclick='document.getElementById("demo").innerHTML = "Bien hecho!"'>Dame clic!</button>
+    
+    <h2>JavaScript puede cambiar Atributos HTML.</h2>
+    <p>En este caso cambia el atributo src (source) de una imagen</p>
+    
+    <button onclick="document.getElementById('myImage').src='pic_bulbon.gif'">Encender</button>
+    <img id="myImage" src="pic_bulboff.gif" style="width:100px">
+    <button onclick="document.getElementById('myImage').src='pic_bulboff.gif'">Apagar</button>
+    
+    <br>
+    
+    <img id="myImage2" src="bastos_atras.jpg" style="width:100px" onclick="document.getElementById('myImage2').src='bastos_frente.jpg'">
+    
+    <br>
+    
+    <p id="demo2">JavaScript cambia el estilo de un elemento HTML.</p>
+    <button type="button" onclick="aumentar()">Cambiar tamaño</button>
+    
+    <br>
+    
+    <p id="demo3">Párvaro CAMBIA con función</p>
+    <button type="button" onclick="document.getElementById('demo3').style.display='none'">Ocultar!</button>
+    
+    <p>JavaScript puede mostrar elementos HTML ocultos.</p>
+    <button type="button" onclick="document.getElementById('demo3').style.display='block'">Mostrar!</button>
+    
+    <h2>JavaScript con Función en HEAD</h2>
+    <button type="button" onclick="miFunction()">Intentalo</button>
+    
+    <h2>JavaScript Externo</h2>
+    <button type="button" onclick="myFunction()">Intentalo2</button>
+    <p>("myFunction está en un archivo externo")</p>
+    
+    <script src="baraja.js"></script>
+</body>
+</html>
